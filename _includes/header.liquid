@@ -42,7 +42,7 @@
 
       <div class="collapse navbar-collapse text-right" id="navbarNav">
         <ul class="navbar-nav ml-auto flex-nowrap">
-          {% assign about_title = "Home" %}
+          {% assign about_title = 'Home' %}
           {% for p2 in site.pages %}
             {% if p2.permalink == '/' %}
               {% if p2.title and p2.title != '' %}
@@ -62,7 +62,7 @@
           </li>
 
           <!-- About Me -->
-          {% assign about_page = site.pages | where: "permalink", "/about/" | first %}
+          {% assign about_page = site.pages | where: 'permalink', '/about/' | first %}
           {% if about_page %}
             <li class="nav-item {% if page.permalink == '/about/' %}active{% endif %}">
               <a class="nav-link" href="{{ '/about/' | relative_url }}">

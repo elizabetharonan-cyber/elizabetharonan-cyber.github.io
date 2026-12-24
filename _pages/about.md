@@ -31,6 +31,7 @@ latest_posts:
   scrollable: true
   limit: 3
 ---
+
 ---
 
 My research seeks to determine how animals sense their internal and external worlds to survive and thrive. I aim to advance understanding of how animals detect and encode salient sensory cues within individual tissues, and transduce these signals to drive appropriate physiological and behavioral responses to maintain homeostasis.

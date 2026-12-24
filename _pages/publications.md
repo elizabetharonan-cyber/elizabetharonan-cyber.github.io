@@ -11,7 +11,7 @@ nav_order: 2
 
 {% include external_profiles.liquid %}
 
-<h3 style="color: var(--global-theme-color); border-bottom: 2px solid var(--global-theme-color); padding-bottom: 0.4rem; margin-bottom: 0.5rem;">Orofacial Somatosensation (Emrick Lab, Postdoc)</h3>
+<h3 style="color: var(--global-theme-color); border-bottom: 2px solid var(--global-theme-color); padding-bottom: 0.4rem; margin-bottom: 0.5rem;">Orofacial Somatosensation</h3>
 <div class="publications">
 {% bibliography --file papers --query @*[author ~= Emrick] --sort year --order descending %}
 </div>
